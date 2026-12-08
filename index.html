@@ -9,73 +9,173 @@
   </head>
 
   <body>
+    <!-- Header -->
     <header>
       <strong>FocusOrb</strong>
-      <nav>
-        <a href="#features">Services</a>
-        <a href="#pricing">Prix</a>
-        <a href="#signin">Se connecter</a>
+      <nav aria-label="main">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#waitlist">Join the beta</a>
       </nav>
     </header>
 
+    <!-- Hero -->
     <main>
-      <section>
-        <h1>Moins de ping. Plus de travail fini.</h1>
-
+      <section id="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Fewer pings. More work done.</h1>
         <p>
-          FocusOrb aide les petites équipes à sortir du flot de notifications et
-          des listes de tâches éparpillées. Chacun lance une
-          <span>session de concentration</span> avec un objectif clair, les
-          messages non urgents attendent la fin de la session, et toute l'équipe
-          voit qui est en focus. Résultat : moins d'interruptions et plus de
-          tâches vraiment terminées.
+          FocusOrb helps small teams break free from the stream of notifications
+          and scattered to-do lists. Everyone starts a
+          <span>focus session</span> with a clear goal, non-urgent messages wait
+          until the session ends, and the whole team can see who's in focus. The
+          result: fewer interruptions and more tasks actually finished.
         </p>
-        <a href="#signin">Commencez gratuitement</a>
+        <a href="#waitlist">Start for free</a>
       </section>
 
-      <section id="features">
-        <h2>Comment FocusOrb protège votre concentration</h2>
+      <!-- Features -->
+      <section id="features" aria-labelledby="features-title">
+        <h2 id="features-title">What FocusOrb does</h2>
 
-        <ul>
-          <li>
-            <h3>Minuteur de concentration</h3>
-            <p>
-              Lancez une session de 25, 50 ou 90 minutes, et FocusOrb met les
-              notifications en pause jusqu'à la fin.
-            </p>
-          </li>
+        <article>
+          <h3>Focus session timer</h3>
+          <p>Block distractions and commit to one task at a time.</p>
+        </article>
 
-          <li>
-            <h3>Tableau de bord d'équipe</h3>
-            <p>
-              Voyez en un coup d'œil qui est en focus, sur quoi, et quand chacun
-              sera disponible.
-            </p>
-          </li>
+        <article>
+          <h3>Shared team dashboard</h3>
+          <p>See everyone's focus score in one place, no meeting needed.</p>
+        </article>
 
-          <li>
-            <h3>Rapport hebdomadaire</h3>
-            <p>
-              Chaque lundi, découvrez le temps de concentration de l'équipe et
-              les tâches vraiment terminées.
-            </p>
-          </li>
-        </ul>
+        <article>
+          <h3>Weekly progress report</h3>
+          <p>Auto-generated every Friday, ready to share with stakeholders.</p>
+        </article>
       </section>
 
-      <section id="signin">
-        <h2>Rejoignez la bêta</h2>
-        <p>
-          FocusOrb ouvre ses portes à un petit groupe d'équipes pionnières.
-          Inscrivez-vous dès maintenant pour faire partie des premières à
-          l'essayer, gratuitement, et nous aider à façonner le produit.
-        </p>
-        <a href="#signin">S'inscrire sur la liste d'attente</a>
+      <!-- Testimonials -->
+      <section id="testimonials" aria-labelledby="voices-title">
+        <h2 id="voices-title">What early users say</h2>
+        <figure>
+          <blockquote>
+            <p>
+              Our weekly standups shrank from 45 minutes to 10 once everyone had
+              a shared focus log.
+            </p>
+          </blockquote>
+          <figcaption>Zara, climate marketplace founder</figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            <p>
+              Investors stopped asking for status decks mid-sprint. The weekly
+              report handled it.
+            </p>
+          </blockquote>
+          <figcaption>Noah, AI ops lead</figcaption>
+        </figure>
+        <figure>
+          <blockquote>
+            <p>
+              Three months in, meeting debt is down 40%. That is the only metric
+              the board cares about.
+            </p>
+          </blockquote>
+          <figcaption>Mei, Head of Ops</figcaption>
+        </figure>
+      </section>
+
+      <!-- Pricing -->
+
+      <section id="pricing" aria-labelledby="pricing-title">
+        <h2 id="pricing-title">Simple pricing</h2>
+        <dl>
+          <dt><strong>Explorer</strong></dt>
+          <dd>Free forever. Up to 3 team members. Focus session timer.</dd>
+          <dt><strong>Collective</strong></dt>
+          <dd>
+            $12 per seat per month. Unlimited members. Shared dashboard and
+            weekly reports.
+          </dd>
+        </dl>
+      </section>
+
+      <!-- Contact form -->
+
+      <section id="waitlist" aria-labelledby="waitlist-title">
+        <h2 id="waitlist-title">Join the beta</h2>
+
+        <form>
+          <fieldset>
+            <legend>
+              FocusOrb is opening its doors to a small group of early-adopter
+              teams. Join the waitlist to be among the first to try it for free
+              and help shape the product.
+            </legend>
+            <p>
+              <label for="name">Full name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="email">Work email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="role">Your role</label>
+              <select name="role" id="role" required>
+                <option value="">Select a role</option>
+                <option value="founder">Founder</option>
+                <option value="operator">Operator</option>
+                <option value="engineer">Engineer</option>
+                <option value="designer">Designer</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="tellmore">Tell us about your team (optional)</label>
+              <textarea
+                name="tellmore"
+                id="tellmore"
+                rows="3"
+                placeholder="How many people? What tools do you use?"
+              ></textarea>
+            </p>
+
+            <p>
+              <input id="checkbox" name="checkbox" type="checkbox" required />
+              <label for="checkbox">I understand the beta obligations</label>
+            </p>
+
+            <p>
+              <button type="submit">Reserve beta seat</button>
+            </p>
+          </fieldset>
+        </form>
       </section>
     </main>
 
+    <!-- Footer -->
     <footer>
-      <p>FocusOrb 2026</p>
+      <nav aria-label="footer">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <p><small>&copy; 2026 FocusOrb</small></p>
     </footer>
   </body>
 </html>
