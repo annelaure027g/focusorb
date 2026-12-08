@@ -107,11 +107,7 @@
 
         <form>
           <fieldset>
-            <legend>
-              FocusOrb is opening its doors to a small group of early-adopter
-              teams. Join the waitlist to be among the first to try it for free
-              and help shape the product.
-            </legend>
+            <legend>Your details</legend>
             <p>
               <label for="name">Full name</label>
               <input
@@ -155,15 +151,26 @@
               ></textarea>
             </p>
 
-            <p>
-              <input id="checkbox" name="checkbox" type="checkbox" required />
-              <label for="checkbox">I understand the beta obligations</label>
+            <p id="betaobligations">
+              Beta participants commit to weekly check-ins and honest feedback
+              during the three-month pilot.
             </p>
 
             <p>
-              <button type="submit">Reserve beta seat</button>
+              <input
+                aria-describedby="betaobligations"
+                id="checkbox"
+                name="checkbox"
+                type="checkbox"
+                required
+              />
+              <label for="checkbox">I understand the beta obligations</label>
             </p>
           </fieldset>
+
+          <p>
+            <button type="submit">Reserve beta seat</button>
+          </p>
         </form>
       </section>
     </main>
